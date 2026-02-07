@@ -1,0 +1,87 @@
+# 🔹 FUNCTIONS
+
+## 🟢 Easy (5)
+
+1. Write a function that takes **two numbers** and returns their **sum**.
+2. Create a function that checks whether a number is **even or odd**.
+3. Write a function that returns the **square of a number**.
+4. Create a function that accepts a name and prints **“Hello, <name>”**.
+5. Write a function that returns the **length of a string**.
+
+---
+
+## 🟡 Medium (5)
+
+1. Write a function that returns the **maximum of three numbers**.
+2. Create a function that checks whether a number is a **palindrome**.
+3. Write a function that returns the **factorial of a number**.
+4. Create a function that counts **vowels in a string**.
+5. Write a function that accepts an array and returns the **sum of its elements**.
+
+---
+
+# 🔹 LOOPS
+
+## 🟢 Easy (5)
+
+1. Use a loop to print numbers from **1 to 10**.
+2. Write a loop to print **even numbers between 1 and 20**.
+3. Print the **table of 5** using a loop.
+4. Using a loop, calculate the **sum of numbers from 1 to 10**.
+5. Print all numbers in an array using a loop.
+
+---
+
+## 🟡 Medium (5)
+
+1. Write a loop to find the **largest number** in an array.
+2. Using a loop, **reverse a number**.
+    
+    Example: `123 → 321`
+    
+3. Write a loop to count the **number of digits** in a number.
+4. Print all **prime numbers between 1 and 50**.
+
+---
+
+# 🔹 ARRAYS
+
+## 🟢 Easy (5)
+
+1. Create an array and print all elements.
+2. Find the **length of an array**.
+3. Write logic to find the **sum of array elements**.
+4. Check whether an element exists in an array.
+5. Find the **smallest number** in an array.
+
+---
+
+## 🟡 Medium (5)
+
+1. Find the **second largest element** in an array.
+2. Count how many elements are **even and odd**.
+3. Reverse an array.
+4. Remove **duplicate elements** from an array.
+5. Merge two arrays into one array.
+
+---
+
+# 🔹 STRING METHODS
+
+## 🟢 Easy (5)
+
+1. Find the **length of a string**.
+2. Convert a string to **uppercase**.
+3. Check whether two strings are **equal**.
+4. Count the number of **characters** in a string.
+5. Print each character of a string separately.
+
+---
+
+## 🟡 Medium (5)
+
+1. Reverse a string.
+2. Count the **number of vowels** in a string.
+3. Check whether a string is a **palindrome**.
+4. Count the **number of words** in a sentence.
+5. Capitalize the **first letter of each word**.
