@@ -1,0 +1,61 @@
+🔹 A) for Loop (4 Questions)
+1️⃣ Easy
+Print numbers from 1 to 10.
+2️⃣ Easy
+Print even numbers between 1 and 20.
+3️⃣ Medium
+Find the sum of numbers from 1 to 100.
+4️⃣ Medium:
+Reverse a string using a for loop.
+🔹 B) while Loop (4 Questions)
+1️⃣ Easy
+Print numbers from 10 to 1.
+2️⃣ Easy
+Print first 5 multiples of 3.
+3️⃣ Medium
+Find factorial of a number using while.
+4️⃣ Medium
+Count digits in a number using while.
+🔹 C) do...while Loop (4 Questions)
+1️⃣ Easy
+Print numbers from 1 to 5.
+2️⃣ Easy
+Keep printing numbers until number becomes 5.
+3️⃣ Medium
+Reverse a number using do...while.
+4️⃣ Medium
+Keep asking user input until user enters positive number.
+🔹 D) Array Methods (Easy + Medium)
+1️⃣ forEach
+Easy: Print all elements of array.
+Medium: Multiply each element by 2 and print result.
+2️⃣ concat
+Easy: Merge two arrays.
+Medium: Merge three arrays.
+3️⃣ join
+Easy: Convert array to string separated by commas.
+Medium: Convert array to string separated by "-".
+4️⃣ for...of
+Easy: Print elements of array.
+Medium: Find sum of array using for...of.
+5️⃣ for...in
+Easy: Print object keys.
+Medium: Print object keys and values.
+6️⃣ Array.from
+Easy: Convert string into array.
+Medium: Create array from numbers 1–5 using Array.from.
+7️⃣ reduce
+Easy: Find sum of array.
+Medium: Find maximum number using reduce.
+8️⃣ map
+Easy: Multiply all numbers by 2.
+Medium: Convert names to uppercase.
+9️⃣ filter
+Easy: Filter even numbers.
+Medium: Filter numbers greater than 50.
+🔟 slice
+Easy: Get first 3 elements.
+Medium: Extract middle elements from array.
+1️⃣1️⃣ splice
+Easy: Remove 1 element from array.
+Medium: Replace 2 elements with new values.
